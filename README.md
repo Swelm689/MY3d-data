@@ -63,10 +63,3 @@ alephgeo satellite --place "Colosseum, Rome" --best-match -o captures
 
 See the [CLI docs](docs/cli.md) for examples and details.
 
-> [!CAUTION]  
-> Data licenses:
-> - **Street View, satellite imagery, 3D meshes**: © Google and its providers. Downloading them goes against Google's terms. Not affiliated with Google. You are responsible for how you use this tool and the data it downloads.
-> - **OSM data and geocoding**: [ODbL](https://opendatacommons.org/licenses/odbl/). Commercial use allowed with "© OpenStreetMap contributors" credit. Shared modified databases must stay ODbL.
-> - **Terrain**: [AWS Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md), open sources. Commercial use allowed with the credits listed there.
-> 
-> Also, this tool uses undocumented APIs so it may break or hit rate limits.
